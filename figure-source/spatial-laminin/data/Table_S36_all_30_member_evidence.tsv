@@ -1,0 +1,301 @@
+gene	molecular_group	comparison	layer	contrast	unit	effect	CI_low	CI_high	FDR	status	reference_source	reference_source_donors
+LAMA1	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.47220325165681	1.04172086824842	1.9026856350652	2.02280583575724e-06	EVALUATED	Sertoli	4
+LAMA1	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.6456060497	0.15305448647208	1.13815761292792	0.0270382084437354	EVALUATED	Sertoli	4
+LAMA1	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Sertoli	4
+LAMA1	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.445045239895834	-0.257008903287804	1.14709938307947	0.289167061193263	EVALUATED	Sertoli	4
+LAMA1	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Sertoli	4
+LAMA1	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Sertoli	4
+LAMA1	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Sertoli	4
+LAMA1	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Sertoli	4
+LAMA1	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Sertoli	4
+LAMA1	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.938911917024891	-0.140889418518856	2.01871325256864	0.841610550758305	EVALUATED	Sertoli	4
+LAMA2	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.63834981815745	1.26283690109265	2.01386273522224	2.31194721044157e-08	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.6353410729	0.639194406704084	2.63148773909592	0.0071301923890073	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+LAMA2	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	1.22301236116667	0.531392616577897	1.91463210575544	0.0135200120721018	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.01603632106196	0.159059729613247	1.87301291251068	0.0986781635708895	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.15767786851753	0.315241343662542	2.00011439337251	0.0607062715883969	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.637703868657918	-1.02150954765657	-0.253898189659264	0.0234682264201009	EVALUATED	Peritubular_myoid	4
+LAMA2	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+LAMA2	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+LAMA2	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.53892357019701	-0.578635546796066	1.65648268719009	0.904302678425303	EVALUATED	Peritubular_myoid	4
+LAMA3	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.777663286530875	0.323411585693691	1.23191498736806	0.0078754189622463	EVALUATED	Endothelial	3
+LAMA3	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.202171899	-0.0257755027557057	0.430119300755705	0.128193361528102	EVALUATED	Endothelial	3
+LAMA3	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+LAMA3	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.338051502	0.0934591271156335	0.582643876884366	0.0383690283607873	EVALUATED	Endothelial	3
+LAMA3	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.37684790402747	-0.180140972694559	2.9338367807495	0.183041181346843	EVALUATED	Endothelial	3
+LAMA3	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.62270888299081	0.177293376796223	3.0681243891854	0.105652492859027	EVALUATED	Endothelial	3
+LAMA3	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+LAMA3	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+LAMA3	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+LAMA3	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+LAMA4	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.9603851867388	1.12941118494052	2.79135918853708	0.0003783090074353	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.16824010875	0.706046325406071	1.63043389209393	0.0001713020976873	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+LAMA4	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.938963727145833	0.228214213061036	1.64971324123063	0.0451903647448068	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.437851717953246	-0.109965260543873	0.985668696450365	0.220472212463598	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.442467438657569	-0.0638094172316934	0.948744294546832	0.18259217985515	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.0125310516029818	-0.656932927998127	0.68199503120409	0.980160361108849	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	1.19916247249769	0.578702419033815	1.81962252596156	0.0175014071312116	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	1.85095324796901	1.23049319450514	2.47141330143288	3.03810703105148e-05	EVALUATED	Interstitial_stromal	5
+LAMA4	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-1.12075442072905	-1.97140952662832	-0.270099314829777	0.791573660751075	EVALUATED	Interstitial_stromal	5
+LAMA5	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.61823614665943	1.07984866906966	2.1566236242492	1.55532799750385e-05	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.880567149	0.579869745185927	1.18126455281407	3.33846225784341e-05	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+LAMA5	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.790181222916667	0.286748411591876	1.29361403424146	0.0231995951534618	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.958869641573941	0.218591831746191	1.69914745140169	0.0795442994453439	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.940968056654683	0.166428008216107	1.71550810509326	0.0859257220746702	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-1.18384473719063	-1.87071362457779	-0.496975849803463	0.0201628549184414	EVALUATED	Endothelial	3
+LAMA5	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+LAMA5	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+LAMA5	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-0.754047377236517	-1.70168308672166	0.193588332248627	0.841610550758305	EVALUATED	Endothelial	3
+LAMB1	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.123935899701385	-0.387617950080066	0.635489749482835	0.759953209013904	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.8291315239	1.25853067077173	2.39973237702827	1.14546305350806e-05	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+LAMB1	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.980933007895833	0.278737711371842	1.68312830441982	0.0369217520880855	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.49384588474085	-0.708548595164211	1.69624036464591	0.504135461695188	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.665006234287674	-0.442176202472818	1.77218867104817	0.334989839244754	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.237416625792195	-0.70402648978188	0.22919323819749	0.424947572524921	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	-0.178854868917648	-0.435228889615897	0.0775191517806	0.32375192998885	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.198430317412821	-0.0579437032854269	0.45480433811107	0.180030494960453	EVALUATED	Peritubular_myoid	4
+LAMB1	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.314717831700113	-0.728059942813113	1.35749560621334	0.97219547486369	EVALUATED	Peritubular_myoid	4
+LAMB2	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.896211389664781	0.507492752509085	1.28493002682048	0.0004875283384377	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.1073464055	0.576953027354701	1.6377397836453	0.0010908400702986	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+LAMB2	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	1.33038169291667	0.674441242416905	1.98632214341643	0.0064796106808172	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.18622098073875	0.51820677888428	1.85423518259321	0.0376864503185908	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.39460149934637	0.760691138490021	2.02851186020272	0.0167646700994633	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.0175784110876083	-0.332997354964812	0.368154177140028	0.944695139799792	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.322687045175659	0.0703855653159305	0.574988525035387	0.0731540575483045	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.728132165469599	0.475830685609871	0.980433645329328	4.06203784807057e-05	EVALUATED	Interstitial_stromal	5
+LAMB2	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.415987510239568	-0.470066870798731	1.30204189127787	0.909145244152051	EVALUATED	Interstitial_stromal	5
+LAMB3	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	-0.111794034830915	-0.632881195729296	0.409293126067465	0.789115238388841	EVALUATED	Interstitial_stromal	5
+LAMB3	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.6283279692	-1.06964785159813	2.32630378999813	0.540477366154807	EVALUATED	Interstitial_stromal	5
+LAMB3	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+LAMB3	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+LAMB3	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	-0.449174901884665	-1.99857532638378	1.10022552261445	0.643437191266994	EVALUATED	Interstitial_stromal	5
+LAMB3	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Interstitial_stromal	5
+LAMB3	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-1.88248347031937	-3.57507289280974	-0.189894047829006	0.0946760752609306	EVALUATED	Interstitial_stromal	5
+LAMB3	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Interstitial_stromal	5
+LAMB3	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Interstitial_stromal	5
+LAMB3	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Interstitial_stromal	5
+LAMC1	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.327011622486661	-0.092370497471111	0.746393742444432	0.246542727547557	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.1895793394	0.816068337554587	1.56309034124541	1.24025881931337e-05	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+LAMC1	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.528078591250001	0.20964025931773	0.846516923182272	0.0181278604947072	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.925650591167821	0.341085894905725	1.51021528742992	0.0495603188899257	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.767767419693502	0.0427135123432786	1.49282132704373	0.121675754534391	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.477472259521234	-0.932019923847812	-0.0229245951946562	0.110649733683048	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.289427391439244	0.0365683734185525	0.542286409459935	0.103023681539384	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.685085716451109	0.432226698430418	0.9379447344718	7.06579839942757e-05	EVALUATED	Interstitial_stromal	5
+LAMC1	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.391810679590572	-0.503163859234196	1.28678521841534	0.909145244152051	EVALUATED	Interstitial_stromal	5
+LAMC2	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	-1.40025888872202	-1.91224907789918	-0.888268699544865	5.84354501055587e-05	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	-0.68869809855	-1.49043937318203	0.113043176082028	0.140481619061909	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Spermatid	5
+LAMC2	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	-0.270296860458333	-0.411268028645301	-0.129325692271366	0.0088744360207207	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	-0.868394783835034	-2.63243035042391	0.895640782753846	0.427727208199209	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	-2.34001606798472	-4.58306024223771	-0.0969718937317317	0.125779066430527	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.0780741593067532	-0.874011625784543	0.717863307171036	0.891320806414183	EVALUATED	Spermatid	5
+LAMC2	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatid	5
+LAMC2	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatid	5
+LAMC2	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Spermatid	5
+LAMC3	Laminin chains	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	2.0004724851843	1.33894250990467	2.66200246046393	1.41620573244788e-05	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.0564424075	0.399578798662918	1.71330601633708	0.0081959919916206	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	1.56889089037949	1.22979193739325	1.90798984336573	2.9975806014756698e-12	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.53932398	0.0896021452488475	0.989045814751153	0.0629128579986157	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.19297179676826	0.74853836214972	1.63740523138679	0.0140468390535379	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.41420730760535	0.917423114902819	1.91099150030789	0.0087112301870321	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-1.21934262873819	-1.72023210581226	-0.718453151664128	0.0038369721525654	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	-0.246620012301651	-0.5822602583023	0.0890202336989971	0.29983735356963	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	-0.168764049810138	-0.504404295810786	0.166876196190511	0.388912685782278	EVALUATED	Peritubular_myoid	4
+LAMC3	Laminin chains	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.559683527939681	-0.808571846671314	1.92793890255068	0.909145244152051	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.03267688087111	0.44531050288308	1.62004325885913	0.0064463367588577	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.10623634675	0.517693108944634	1.69477958455537	0.0026192443743041	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.436407317833909	0.292864284776995	0.579950350890822	2.32201106853381e-07	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.800785952749999	0.335240015400911	1.26633189009909	0.0153565744885044	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.447571108361916	-0.487308642708264	1.3824508594321	0.43951879937748	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.666035315554293	-0.264571751904964	1.59664238301355	0.26079395700576	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.430417275825073	-0.415508039627014	1.27634259127716	0.42466450879438	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.629461524764288	0.317964164478043	0.940958885050533	0.0148319878254816	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.948291980436188	0.636794620149943	1.25978934072243	2.49220553227919e-05	EVALUATED	Peritubular_myoid	4
+COL4A1	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-0.100768020581174	-0.931266472003131	0.729730430840783	0.98405725339113	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.10549823916316	0.72595343709324	1.48504304123309	2.42857093604557e-05	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.2356919666	0.543207929133426	1.92817600406657	0.0039228958427045	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	1.00512715442985	0.750727273672916	1.25952703518679	3.51743201084761e-10	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.625083165666666	0.171097564243415	1.07906876708992	0.0390075705898495	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.614499731125891	-0.275276681545903	1.50427614379769	0.278743974286506	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.886213353560989	0.0546016050850636	1.71782510203691	0.119868643533029	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.766529702853182	-1.33172787062612	-0.201331535080246	0.0508570319896995	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.73848456917573	0.384643251587289	1.09232588676417	0.0125902030722646	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.924907962520679	0.571066644932238	1.27874928010912	9.95041470235421e-05	EVALUATED	Peritubular_myoid	4
+COL4A2	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-0.0019327147358544	-0.828886549093798	0.825021119622089	0.998497131934584	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.40459591477304	0.82438152055402	1.98481030899207	0.0002776110027011	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.8901487505	0.337511297743136	1.44278620325686	0.0081145073514081	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+COL4A3	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.824232950291667	-0.0453168044411233	1.69378270502446	0.1245464342511	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.146535274839589	-1.06940017297713	1.36247072265631	0.853674223008641	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.292615507418653	-0.837358385970128	1.42258940080743	0.679818753625514	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	1.31159881265522	-0.152844923155174	2.77604254846561	0.166990151967066	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	1.55905780489401	-0.598744131684884	3.71685974147291	0.306979868661651	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	2.45562198582389	0.297820049244996	4.61342392240279	0.0493220646732429	EVALUATED	Peritubular_myoid	4
+COL4A3	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Peritubular_myoid	4
+COL4A4	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.05209808611605	0.582668856000218	1.52152731623188	0.0006677578018155	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.8358590599	1.0552110976361	2.6165070221639	0.0003578412756528	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+COL4A4	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.618443861791667	-0.374410106314088	1.61129782989742	0.297811697802854	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.762995217557173	-0.26887525988009	1.79486569499444	0.250890286814675	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.744190628297729	-0.424207393247625	1.91258864984308	0.311084621002333	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.5594673406242	-0.436454496609973	1.55538917785837	0.378288004669997	EVALUATED	Peritubular_myoid	4
+COL4A4	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+COL4A4	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+COL4A4	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Peritubular_myoid	4
+COL4A5	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.42741935046757	0.842635277064769	2.01220342387038	0.0002526050793923	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.859403824066667	0.414617254727847	1.30419039340549	0.0021008763614163	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	1.39183227863554	1.124545426698	1.65911913057308	5.77919080472855e-14	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.90887502425	0.271319084734704	1.5464309637653	0.0341169531499367	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.85490683650457	0.0416745664951459	1.66813910651399	0.12990257288971	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.86135661562965	0.0325549608728257	1.69015827038648	0.126786910427037	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	1.0833675515965	0.470184948042817	1.69655015515019	0.0180732731072723	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	-0.271099892766292	-0.595403663104775	0.0532038775721898	0.228105288712377	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.0257043352088733	-0.298599435129609	0.350008105547356	0.897360915364959	EVALUATED	Peritubular_myoid	4
+COL4A5	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Peritubular_myoid	4
+COL4A6	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.63517081735015	1.18329198488022	2.08704964982009	7.58417957999706e-07	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.53432724235	0.0603703710770287	1.00828411362297	0.054605987038636	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.682346726232854	0.491625301020626	0.873068151445081	5.05201908398226e-09	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.978385918833333	0.308968128650402	1.64780370901626	0.0309572910325763	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.678748847090343	-0.327067015761254	1.68456470994194	0.289036269553226	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.932500620875259	-0.21823528475398	2.0832365265045	0.21068989845666	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	2.10719955970069	1.16462491820666	3.04977420119473	0.0059871224258284	EVALUATED	Peritubular_myoid	4
+COL4A6	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+COL4A6	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Peritubular_myoid	4
+COL4A6	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.207715969871057	-0.88508914122079	1.30052108096291	0.98405725339113	EVALUATED	Peritubular_myoid	4
+COL7A1	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	-0.0163682587598966	-0.383321250825948	0.350584733306155	0.960347785625678	EVALUATED	Spermatid	5
+COL7A1	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.5875223078	0.0119561983402106	1.16308841725979	0.0808060966831535	EVALUATED	Spermatid	5
+COL7A1	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.212932491182794	-0.0046745604290862	0.430539542794675	0.0658290785781348	EVALUATED	Spermatid	5
+COL7A1	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.326906087541665	-0.499935012658079	1.15374718774141	0.513684812232595	EVALUATED	Spermatid	5
+COL7A1	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.01419876806208	0.301168952649983	1.72722858347418	0.0634224205889281	EVALUATED	Spermatid	5
+COL7A1	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.06030205658807	0.282062729552652	1.83854138362349	0.0622520663968923	EVALUATED	Spermatid	5
+COL7A1	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	1.03164850111534	-0.207932554559261	2.27122955678994	0.196306497217808	EVALUATED	Spermatid	5
+COL7A1	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatid	5
+COL7A1	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatid	5
+COL7A1	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Spermatid	5
+COL18A1	Collagens	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.646204088286393	-0.0798404634021443	1.37224863997493	0.179174928722008	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.2727190349	0.759049948034758	1.78638812176524	0.000211469830396	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+COL18A1	Collagens	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.893349085583333	0.289042708416109	1.49765546275056	0.0295981738392088	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.687151382495543	-0.111636193605895	1.48593895859698	0.193092618928628	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.616363897867456	-0.395516435296202	1.62824423103111	0.328955275541588	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-0.636592875100309	-1.25047872712184	-0.0227070230787748	0.114915560332834	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.767551597569556	0.136515070660078	1.39858812447903	0.0853204329012539	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	1.62569304602247	0.994656519112988	2.25672957293194	0.0001150023125366	EVALUATED	Peritubular_myoid	4
+COL18A1	Collagens	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-0.0939627687076985	-1.71280924046948	1.52488370305408	0.98405725339113	EVALUATED	Peritubular_myoid	4
+ITGA1	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	-1.09727395786477	-1.88204292689765	-0.312504988831885	0.0294160791330155	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.1546435314	0.477824324213342	1.83146273858666	0.0054514802855963	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+ITGA1	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.440093402916666	0.0982547184408231	0.781932087392509	0.0495581752193406	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.34410289829573	0.342133739239317	2.34607205735213	0.0728464346859547	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.43382800691486	0.454195705685836	2.41346030814388	0.0507834402753945	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	1.80744423337627	-1.20518649255622	4.82007495930875	0.346700193570481	EVALUATED	Endothelial	3
+ITGA1	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA1	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA1	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+ITGA2	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.13655379719435	0.64349444574989	1.6296131486388	0.0004898943203695	EVALUATED	Endothelial	3
+ITGA2	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.426724997875	-0.301859824770807	1.15530982052081	0.319321723025629	EVALUATED	Endothelial	3
+ITGA2	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+ITGA2	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.127389470625	-0.0547000425699015	0.309478983819902	0.243194536662282	EVALUATED	Endothelial	3
+ITGA2	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+ITGA2	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+ITGA2	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+ITGA2	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA2	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA2	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+ITGA3	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.874362530782716	0.526269794942432	1.222455266623	0.000178167203939	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.1614647086	0.369019069783553	1.95391034741645	0.0146584146057808	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.459999422799854	0.334153524256251	0.585845321343456	2.8963982046097802e-09	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.451259875958333	0.076120339497583	0.826399412419083	0.0624321315422211	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.694538452062293	-0.426816189215565	1.81589309334015	0.326925315140583	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.691278493399173	-0.387590715233434	1.77014770203178	0.308369722281684	EVALUATED	Endothelial	3
+ITGA3	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+ITGA3	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA3	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA3	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+ITGA6	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.746656371344	1.14441350502166	2.34889923766633	2.59927655603751e-05	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.7721805621	0.115941679141706	1.42841944505829	0.045375990637845	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.500089825941613	-0.087542678530088	1.08772233041331	0.109820104123557	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.560083805916666	0.0690722867130841	1.05109532512025	0.0732350029482103	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.97881810641396	-0.369001226514466	2.32663743934239	0.258476497470596	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.19930266872528	-0.259849688625613	2.65845502607616	0.204954210997768	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.130802426908208	-1.27474317842574	1.53634803224215	0.896163982822608	EVALUATED	Endothelial	3
+ITGA6	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA6	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGA6	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+ITGA7	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.580118181858842	0.0858890489617635	1.07434731475592	0.0694752947063732	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.1214053887	0.435199445299333	1.80761133210067	0.007360031125066	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Spermatogonia	5
+ITGA7	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.193299384041667	-0.0108199661639367	0.39741873424727	0.124907149401222	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.405407666698872	-0.716433296180264	1.52724862957801	0.562340309618603	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.146813010736277	-1.23021482885129	1.52384085032384	0.869304423871733	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-1.27312563499052	-2.14041794447266	-0.405833325508386	0.0382114655852738	EVALUATED	Spermatogonia	5
+ITGA7	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatogonia	5
+ITGA7	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Spermatogonia	5
+ITGA7	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Spermatogonia	5
+ITGAV	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.02305322018604	0.406431603700138	1.63967483667194	0.0098630867937093	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.28400924045	0.862086292770645	1.70593218812935	2.15942847816876e-05	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Sertoli	4
+ITGAV	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.629536881875	-0.129136476954578	1.38821024070458	0.172096816520851	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.980062228836079	0.256926533505484	1.70319792416667	0.0710956094970823	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.00794024072548	0.305184457668286	1.71069602378268	0.0539848977784311	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.623014348946661	-0.157779989968979	1.4038086878623	0.2136555870895	EVALUATED	Sertoli	4
+ITGAV	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Sertoli	4
+ITGAV	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Sertoli	4
+ITGAV	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Sertoli	4
+ITGB1	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+ITGB1	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.0902492106	0.583145634001628	1.59735278719837	0.0008397934617457	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	0.73816830469764	0.56194454469936	0.91439206469592	6.45800403526582e-11	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.784926467888887	0.418338855636061	1.15151408014171	0.0046394523753753	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.65792326411072	-0.079735209829357	1.3955817380508	0.180142443329189	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.816795494713427	0.0409000722051648	1.59269091722169	0.123457596890287	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.474543600774738	0.142774483607794	0.806312717941683	0.0420323949581377	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.357570744791271	0.0377173911748044	0.677424098407738	0.108727146389471	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.559250826791882	0.239397473175415	0.879104180408348	0.0036933045358016	EVALUATED	Peritubular_myoid	4
+ITGB1	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Peritubular_myoid	4
+ITGB4	Integrin receptors	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	-0.446474803553975	-0.922960052394031	0.0300104452860802	0.155042978439805	EVALUATED	Endothelial	3
+ITGB4	Integrin receptors	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.4664878316	0.160840088696564	0.772135574503436	0.011489829470862	EVALUATED	Endothelial	3
+ITGB4	Integrin receptors	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+ITGB4	Integrin receptors	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.189385620625	-0.0066951318098207	0.385466373059821	0.118307426291729	EVALUATED	Endothelial	3
+ITGB4	Integrin receptors	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.2603919383065	0.0929931884547115	2.42779068815829	0.122631480237045	EVALUATED	Endothelial	3
+ITGB4	Integrin receptors	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.35778813416816	0.209888309395281	2.50568795894104	0.0924062059470117	EVALUATED	Endothelial	3
+ITGB4	Integrin receptors	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	NA	NA	NA	NA	FILTERED_OR_UNMEASURED	Endothelial	3
+ITGB4	Integrin receptors	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGB4	Integrin receptors	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+ITGB4	Integrin receptors	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	NA	NA	NA	NA	NOT_EVALUABLE_AFTER_QC	Endothelial	3
+HSPG2	Matrix partners	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.03642398990742	0.0437198373626549	2.02912814245218	0.109361262102568	EVALUATED	Endothelial	3
+HSPG2	Matrix partners	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	0.6151506305	0.155841571146093	1.07445968985391	0.0241662398175729	EVALUATED	Endothelial	3
+HSPG2	Matrix partners	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+HSPG2	Matrix partners	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	NA	NA	NA	NA	NOT_MEASURED	Endothelial	3
+HSPG2	Matrix partners	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.09048543768158	0.461132824015393	1.71983805134777	0.0398000770857978	EVALUATED	Endothelial	3
+HSPG2	Matrix partners	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.22882314413581	0.654908542625892	1.80273774564573	0.0177477378607982	EVALUATED	Endothelial	3
+HSPG2	Matrix partners	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	-2.02741329479471	-2.72619039904599	-1.32863619054344	0.0013627026436486	EVALUATED	Endothelial	3
+HSPG2	Matrix partners	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+HSPG2	Matrix partners	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	NA	NA	NA	NA	NOT_IN_ANALYTIC_GENE_TABLE	Endothelial	3
+HSPG2	Matrix partners	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-0.836473412636704	-1.6509383231825	-0.0220085020909119	0.841610550758305	EVALUATED	Endothelial	3
+NID1	Matrix partners	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	1.08171164657028	0.628382274137536	1.53504101900303	0.0003301261933111	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.3182712004	0.730177809259172	1.90636459154083	0.0005728475421699	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Interstitial_stromal	5
+NID1	Matrix partners	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.2560371755	0.0359716886281387	0.47610266237186	0.0691178984989439	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.95756736909974	0.381423451554811	1.53371128664467	0.0441199765160932	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	0.666119867162789	0.0512762360127507	1.28096349831283	0.115322579129326	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	0.267440569218843	-0.202349237444634	0.73723037588232	0.373052094302079	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	0.252557886324585	0.0090311957575095	0.49608457689166	0.13336485330757	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	0.508580924748429	0.265054234181354	0.752107615315504	0.0008212043841381	EVALUATED	Interstitial_stromal	5
+NID1	Matrix partners	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	0.0777297258847997	-0.720179851626371	0.875639303395971	0.98405725339113	EVALUATED	Interstitial_stromal	5
+NID2	Matrix partners	GSE4797	Bulk RNA	JS2 minus JS10	log2 expression difference	0.183758936599229	-0.396822518801219	0.764340391999678	0.677191700867871	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	GSE145467	Bulk RNA	Impaired minus normal	log2 ratio difference	1.7651214714	1.07096020639915	2.45928273640086	0.0001613950949859	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	GSE9210	Bulk RNA	NOA minus OA	log2 ratio difference	NA	NA	NA	NA	NOT_MEASURED	Peritubular_myoid	4
+NID2	Matrix partners	GSE108886	Bulk RNA	NOA minus OA	normalized-signal difference	0.724590621916667	0.0121308432964239	1.43705040053691	0.102949571531946	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	Peritubular	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.16639763093452	-0.162838491240178	2.49563375310922	0.185852648918325	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	Original_PMC	Cellular RNA	Cryptozoospermia minus OA	log2 fold change	1.2248724281518	-0.0845746392388016	2.53431949554241	0.16051559851463	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	Interstitial	Cellular RNA	iNOA minus OA	log2 fold change	1.32085155124251	0.0365023594642675	2.60520074302075	0.117733170361163	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	FFPE_Hyp	Whole-tissue protein	Hypospermatogenesis minus OA	log2 abundance difference	1.0324952328306	0.314456092972883	1.75053437268832	0.0493588957003114	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	FFPE_SCO	Whole-tissue protein	SCO minus OA	log2 abundance difference	2.04776735439693	1.32972821453921	2.76580649425464	4.36067445892319e-05	EVALUATED	Peritubular_myoid	4
+NID2	Matrix partners	Isolated_ECM	Isolated-matrix protein	Retrieval-negative minus retrieval-positive iNOA	log2 abundance difference	-1.16637330200923	-2.1970026988118	-0.13574390520666	0.841610550758305	EVALUATED	Peritubular_myoid	4
